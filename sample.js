@@ -1,4 +1,8 @@
-let name = "Archanaamirasdf"
-console.log(name)  
+let user = {
+    name: "Archana",
+    age: 23
+}
+
+console.log(user)  
 
 
